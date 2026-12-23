@@ -3,11 +3,14 @@
     <head>
         <meta charset="UTF-8">
         <title>Audio Visualizer</title>
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
+        <header>Play your audio!!!</header>
+        <p1> Use an mp3 file and watch that music move!!!</p1>
         <input type="file" id="file" accept="audio/*">
         <audio id="audio" controls></audio>
-        <canvas id="canvas" width="800" height="300"></canvas>
+        <canvas id="canvas" width="800" height="500"></canvas>
 
         <script>
             const file = document.getElementById("file");
@@ -62,7 +65,7 @@
                         barWidth - 1,
                         height
                     );
-                    ctx.fillStyle = `hsl(${i / data.length * 360 + 5}, 80%, 60%)`;
+                    ctx.fillStyle = `hsl(${i / data.length * 360 + 5}, 80%, 80%)`;
                 }
                 requestAnimationFrame(draw);
             }
